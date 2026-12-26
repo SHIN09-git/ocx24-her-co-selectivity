@@ -1,3 +1,5 @@
+> **[仓库版 v1.0.1](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.1) · 仅变更许可**　[列明的自有原创部分](LICENSING.md)采用 [MITNC-1.1](LICENSE)。此前的授权和研究结果均不变。
+
 # v1.0.0 — OCx24 HER 前测增量检验
 
 发布日期：2026-10-22。作者：JIN HANZHE。

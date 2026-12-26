@@ -1,5 +1,7 @@
 # A grouped evaluation of HER premeasurement for CO selectivity prediction in OCx24
 
+> **[Source release v1.0.1](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.1) · Licensing only.** [MITNC-1.1](LICENSE) applies to the [listed original contributions](LICENSING.md). Earlier grants and research results are unchanged.
+
 [中文](README.md) · [Reproduction](REPRODUCING.md) · [Authorship](AUTHORSHIP.md) · [Licensing](LICENSING.md)
 
 **HER premeasurement did not provide stable incremental predictive value within the fixed OCx24 dataset, inputs and model classes studied here.** This release preserves a negative result and its auditable computational workflow. It does not establish that HER is universally uninformative.
@@ -17,7 +19,7 @@ Errors are preparation-equal MAEs in percentage points. Intervals resample eleme
 
 ## Reproduce
 
-Download and extract the source bundle from the [v1.0.0 release](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.0), or clone this repository. With Python 3.12, the default audit needs only the standard library:
+Download and extract the source bundle from the [v1.0.1 release](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.1), or clone this repository. With Python 3.12, the default audit needs only the standard library:
 
 ```console
 python reproduce.py
@@ -40,7 +42,7 @@ The 441 electrode pairs represent 230 preparation identifiers and 48 element set
 
 The data cannot establish whether conducting HER causally changes subsequent CO₂ performance. Source holdouts also change elemental coverage. The ethylene-rate appendix concerns only a pinned historical code version and molar rates, not a sixfold error in ethylene FE or an explanation of the primary CO result.
 
-Data: [Abed et al., OCx24](https://arxiv.org/abs/2411.11783), pinned FAIR-Chem commit `0a625a8924cf0a87dffbcd2f0ac58d82ca43bfa4`. [Official dataset license](https://facebookresearch.github.io/fairchem/ocx24/): CC BY 4.0. Original project code: MIT. Original documentation, figures and derived tables: CC BY 4.0. Bundled upstream code retains Meta's MIT notice. Cite both this analysis and OCx24; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [CITATION.cff](CITATION.cff).
+Data: [Abed et al., OCx24](https://arxiv.org/abs/2411.11783), pinned FAIR-Chem commit `0a625a8924cf0a87dffbcd2f0ac58d82ca43bfa4`. [Official dataset license](https://facebookresearch.github.io/fairchem/ocx24/): CC BY 4.0. The specified original programs and guides use [MITNC-1.1](LICENSE). Earlier [MIT](LICENSE-MIT.txt) grants stand. Archived documentation, figures and derived tables retain [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Bundled upstream code retains Meta's MIT notice. Cite both this analysis and OCx24; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [CITATION.cff](CITATION.cff).
 
 Analysis, source checks, drafting and packaging used OpenAI Codex. AI is not an author; see [AUTHORSHIP.md](AUTHORSHIP.md).
 

@@ -1,10 +1,12 @@
 # OCx24：HER 前测对 CO 选择性预测的增量检验
 
+> **[仓库版 v1.0.1](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.1) · 仅变更许可**　[列明的自有原创部分](LICENSING.md)采用 [MITNC-1.1](LICENSE)。此前的授权和研究结果均不变。
+
 [English](README.en.md) · [完整中文报告](05_reports/首期计算研究报告.md) · [复现说明](REPRODUCING.md) · [署名](AUTHORSHIP.md) · [许可](LICENSING.md)
 
 **在固定的 OCx24 数据、输入和模型范围内，加入 HER 前测没有带来稳定的 CO 选择性预测收益。** 这是一项可复现的负结果与方法研究，不是新材料发现，也不能推出 HER 在所有条件下都没有价值。
 
-作者：**JIN HANZHE**，Independent Researcher, Chongqing, China。联系：jinhanzhe09@gmail.com。原分析日期：2026-10-12；公开版整理日期：2026-10-22。版本：**[v1.0.0](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.0)（2026-10-22）**。未进行独立人工科学复核或同行评审。
+作者：**JIN HANZHE**，Independent Researcher, Chongqing, China。联系：jinhanzhe09@gmail.com。原分析日期：2026-10-12；公开版整理日期：2026-10-22。原研究版：**[v1.0.0](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.0)（2026-10-22）**。未进行独立人工科学复核或同行评审。
 
 ## 研究问题与主要结果
 
@@ -23,7 +25,7 @@ M0 使用目标配方的元素比例与合成来源；M1 仅增加同电极 HER 
 
 ## 两种复现入口
 
-从 [v1.0.0 发布页](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.0) 下载源代码包并解压，或克隆本仓库。先安装 Python 3.12，再进入包含复现入口的目录。**快速核查只用 Python 标准库，不需要下载数据或安装第三方包：**
+从 [v1.0.1 发布页](https://github.com/SHIN09-git/ocx24-her-co-selectivity/releases/tag/v1.0.1) 下载源代码包并解压，或克隆本仓库。先安装 Python 3.12，再进入包含复现入口的目录。**快速核查只用 Python 标准库，不需要下载数据或安装第三方包：**
 
 ```console
 python reproduce.py
@@ -63,7 +65,7 @@ HER 前测不是随机处理，现有数据不能回答“先做 HER 是否会�
 
 原始数据来自 [Abed 等的 OCx24](https://arxiv.org/abs/2411.11783)，固定于 FAIR-Chem 提交 `0a625a8924cf0a87dffbcd2f0ac58d82ca43bfa4`。随包只保留复算所需的六份数据表、一份上游代码和上游许可文件，未改写这些原始文件。数据集的许可见 [OCx24 官方说明](https://facebookresearch.github.io/fairchem/ocx24/)。
 
-本项目原创代码采用 MIT；原创报告、图表及派生表采用 CC BY 4.0。上游数据保留其 CC BY 4.0 署名要求，上游代码保留 Meta 的 MIT 许可。使用时应同时引用本项目与 OCx24；具体范围见 [LICENSING.md](LICENSING.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+本版指定的自有程序和说明采用 [MITNC-1.1](LICENSE)，此前的 [MIT](LICENSE-MIT.txt) 授权保留。已发布报告、图表和派生表沿用 [CC BY 4.0](LICENSE-CC-BY-4.0.txt)。上游数据保留其 CC BY 4.0 署名要求，上游代码保留 Meta 的 MIT 许可。使用时应同时引用本项目与 OCx24；具体范围见 [LICENSING.md](LICENSING.md) 和 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 来源核查、计算、文字和公开版整理使用了 OpenAI Codex；AI 不列为作者。详见 [AUTHORSHIP.md](AUTHORSHIP.md)。
 
